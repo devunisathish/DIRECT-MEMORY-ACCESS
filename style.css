@@ -1,0 +1,50 @@
+body{
+font-family: Arial;
+text-align:center;
+background:#f2f4f8;
+}
+
+.main{
+display:flex;
+justify-content:center;
+gap:80px;
+margin-top:40px;
+}
+
+.system{
+border:2px solid black;
+padding:20px;
+background:white;
+border-radius:10px;
+width:220px;
+}
+
+.box{
+border:2px solid black;
+padding:15px;
+margin:10px;
+border-radius:6px;
+}
+
+.cpu{
+background:#ffcccc;
+}
+
+.memory{
+background:#ccf2ff;
+}
+
+.dma{
+background:#fff3cd;
+}
+
+.arrow{
+font-size:25px;
+}
+
+button{
+margin-top:30px;
+padding:10px 20px;
+font-size:16px;
+cursor:pointer;
+}

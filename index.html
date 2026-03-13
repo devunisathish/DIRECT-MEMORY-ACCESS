@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>DMA vs Non-DMA Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>DMA vs Without DMA Simulation</h1>
+
+<div class="main">
+
+<div class="system">
+<h2>Without DMA</h2>
+
+<div class="box">Disk</div>
+<div class="arrow">↓</div>
+
+<div class="box cpu" id="cpu1">CPU</div>
+<div class="arrow">↓</div>
+
+<div class="box memory" id="mem1">Memory</div>
+
+<p>CPU Operations: <span id="cpuOps">0</span></p>
+
+</div>
+
+
+<div class="system">
+
+<h2>With DMA</h2>
+
+<div class="box">Disk</div>
+<div class="arrow">↓</div>
+
+<div class="box dma" id="dma">DMA Controller</div>
+<div class="arrow">↓</div>
+
+<div class="box memory" id="mem2">Memory</div>
+
+<p>CPU Operations: <span id="cpuOpsDMA">0</span></p>
+
+</div>
+
+</div>
+
+<button onclick="startSimulation()">Start Simulation</button>
+
+<p id="status">Press Start to begin simulation</p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
